@@ -1,0 +1,149 @@
+{
+  "meta": {
+    "document_title": "一种示例散热装置",
+    "patent_type": "utility",
+    "review_mode": "full_with_search",
+    "review_date": "2026-12-10",
+    "claims_count": 6,
+    "abstract_chars": 268,
+    "overall_verdict": "存在2处A级硬伤与1篇高风险X/Y对比文件，需修改后再提交。",
+    "has_disclosure_crosscheck": false
+  },
+  "revisions": [
+    {
+      "id": "REV-01",
+      "level": "A",
+      "op": "replace",
+      "para_index": 5,
+      "anchor_paragraph": "根据权利要求1-3任一项所述的散热装置",
+      "find": "权利要求1-3任一项",
+      "replace_with": "权利要求1或2",
+      "occurrence": 1,
+      "rule": "细则第25条第2款",
+      "reason": "消除多项从属权利要求引用多项从属权利要求的违规引用。",
+      "scope_impact": "不变（形式合规必改）",
+      "attach_comment": true
+    },
+    {
+      "id": "REV-02",
+      "level": "B",
+      "op": "delete",
+      "para_index": 2,
+      "anchor_paragraph": "根据权利要求1所述的一种散热装置",
+      "find": "一种",
+      "occurrence": 1,
+      "rule": "细则第25条第1款",
+      "reason": "删除从属权利要求引用部分冗余的“一种”。",
+      "scope_impact": "不变",
+      "attach_comment": false
+    }
+  ],
+  "annotations": [
+    {
+      "id": "ANN-01",
+      "level": "A",
+      "category": "claims",
+      "rule": "细则第25条第2款",
+      "para_index": 5,
+      "anchor_paragraph": "根据权利要求1-3任一项所述的散热装置",
+      "anchor_phrase": "权利要求1-3任一项",
+      "occurrence": 1,
+      "issue": "多项从属权利要求4引用了同为多项从属的权利要求3，构成多项引多项违规。",
+      "suggestion": "改为“根据权利要求1或2所述的散热装置”，或将权利要求3改为单引从权。",
+      "scope_impact": "不变（形式合规必改）"
+    },
+    {
+      "id": "ANN-02",
+      "level": "NOVELTY",
+      "category": "prior_art",
+      "rule": "专利法第22条第2/3款（初筛预警）",
+      "para_index": 2,
+      "anchor_paragraph": "一种散热装置，其特征在于，包括壳体",
+      "anchor_phrase": "包括壳体、导热硅脂层与散热鳍片",
+      "occurrence": 1,
+      "issue": "对比文件D1（CN112345678A）已公开壳体+导热硅脂+散热鳍片组合结构，仅差微流道结构特征。",
+      "suggestion": "建议将权利要求3的微流道结构特征上提并入独立权利要求1，以拉开与D1的创造性距离。",
+      "scope_impact": "限缩（提升授权前景与稳定性）"
+    }
+  ],
+  "overview_tables": {
+    "deletion_test": [
+      {
+        "feature_id": "F1",
+        "feature_text": "壳体(10)",
+        "essential": "是",
+        "reason": "基础结构载体，删去后无安装基础"
+      }
+    ],
+    "support_matrix": [
+      {
+        "claim_no": "1",
+        "feature": "导热硅脂层(20)",
+        "spec_location": "具体实施方式第2段",
+        "has_embodiment": "有",
+        "status": "充分支撑"
+      }
+    ],
+    "terminology_table": [
+      {
+        "unified_term": "基板(11)",
+        "variants_found": "基片（实施例第3段）",
+        "action": "全文统一为「基板」"
+      }
+    ],
+    "prescan_summary": "本地三合一初筛共发现 A级 2 项、B级 3 项、C级 1 项；前向引用疑似项经四步法人工复核已消噪。"
+  },
+  "search_report": {
+    "performed": true,
+    "blocked": false,
+    "block_note": "",
+    "requests_used": 5,
+    "requests_budget": 7,
+    "core_problem": "解决现有高功率模块局部热点散热滞后问题",
+    "predicted_ipc_cpc": ["H05K7/20", "H01L23/367"],
+    "claim1_features": [
+      {"id": "F1", "text": "散热壳体"},
+      {"id": "F2", "text": "内嵌式微流道冷却腔"},
+      {"id": "F3", "text": "高导热硅脂界面层"}
+    ],
+    "queries": [
+      {
+        "round": "轮次1（CN中文精准）",
+        "query": "(散热壳体 OR 散热器) 微流道 导热硅脂",
+        "countries": "CN",
+        "cpc": "",
+        "total_hits": 42,
+        "status": "成功",
+        "web_url": "https://patents.google.com/?q=..."
+      }
+    ],
+    "references": [
+      {
+        "doc_id": "D1",
+        "pub_no": "CN112345678A",
+        "title": "一种带导热硅脂层的鳍片散热壳体",
+        "assignee": "某电子科技有限公司",
+        "priority_date": "2020-05-12",
+        "publication_date": "2021-01-15",
+        "relevance": "Y",
+        "detail_fetched": true,
+        "url": "https://patents.google.com/patent/CN112345678A/zh",
+        "summary": "公开了壳体与导热硅脂层、散热鳍片结合结构，未公开内嵌式微流道。"
+      }
+    ],
+    "feature_comparison": [
+      {
+        "feature_id": "F1",
+        "feature_text": "散热壳体",
+        "matches": {
+          "D1": "已公开（摘要及权1：铝合金散热壳体）"
+        }
+      }
+    ],
+    "novelty_inventiveness_assessment": "综合D1-D3，权1基础结构已被D1公开，建议将从权3的微流道耦合结构并入权1以增强创造性。",
+    "claim_revision_recommendations": [
+      "将从权3中的“内嵌式阶梯微流道”上提至权1作为核心区别特征。",
+      "保留从权4-5的参数范围作为二级退守防线。"
+    ]
+  }
+}
